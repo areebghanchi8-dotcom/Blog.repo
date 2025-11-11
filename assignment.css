@@ -1,0 +1,89 @@
+/* Basic reset and font settings */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container for content */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Header and navigation */
+header {
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin-bottom: 0;
+    color: #2c3e50;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #777;
+    margin-top: 5px;
+}
+
+nav a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Blog post article styling */
+article {
+    margin-bottom: 20px;
+}
+
+article h2 {
+    color: #2980b9;
+    margin-bottom: 10px;
+}
+
+article p {
+    margin-bottom: 15px;
+}
+
+/* Post metadata (author, date) */
+.post-meta {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+    border-left: 3px solid #3498db;
+    padding-left: 10px;
+}
+
+/* Horizontal rule between posts */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 30px 0;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 0.9rem;
+    color: #888;
